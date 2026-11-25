@@ -2397,7 +2397,8 @@
 <reflist>
 <ref refid="3f1666ea-e43b-11f1-a725-e8d0fcdd222b"/>
 <ref refid="46c77898-e43b-11f1-a725-e8d0fcdd222b"/>
-<ref refid="5b4cb42c-e43b-11f1-a725-e8d0fcdd222b"/>
+<ref refid="177a6afe-e8ec-11f1-946e-e8d0fcdd222b"/>
+<ref refid="1e625818-e8ec-11f1-946e-e8d0fcdd222b"/>
 </reflist>
 </ownedOperation>
 <owningPackage>
@@ -2428,7 +2429,7 @@
 <val>169.0</val>
 </width>
 <height>
-<val>140.0</val>
+<val>160.0</val>
 </height>
 <diagram>
 <ref refid="b936666c-e438-11f1-a725-e8d0fcdd222b"/>
@@ -2626,7 +2627,7 @@
 <val>(1.0, 0.0, 0.0, 1.0, 175.271484375, 8.296875)</val>
 </matrix>
 <points>
-<val>[(-34.73633575439453, 33.714874267578125), (1.876953125, 33.714874267578125)]</val>
+<val>[(-34.73633575439453, 42.286302839006694), (1.876953125, 42.28630283900668)]</val>
 </points>
 <head-connection>
 <ref refid="77fa6a84-e43a-11f1-a725-e8d0fcdd222b"/>
@@ -2767,14 +2768,6 @@
 <visibility>
 <val>protected</val>
 </visibility>
-</UML:Operation>
-<UML:Operation id="5b4cb42c-e43b-11f1-a725-e8d0fcdd222b">
-<class_>
-<ref refid="77f90a18-e43a-11f1-a725-e8d0fcdd222b"/>
-</class_>
-<name>
-<val>notify</val>
-</name>
 </UML:Operation>
 <UML:Property id="9f01abc6-e43d-11f1-a725-e8d0fcdd222b">
 <name>
@@ -3182,7 +3175,7 @@
 <val>(1.0, 0.0, 0.0, 1.0, 32.45362701920959, -9.89435825208966)</val>
 </matrix>
 <points>
-<val>[(-10.0, 208.01953125), (-10.0, 167.19528198242188), (-10.0, 131.90610751966778)]</val>
+<val>[(-10.0, 208.01953125), (-10.0, 167.19528198242188), (-10.0, 151.90610751966778)]</val>
 </points>
 <head-connection>
 <ref refid="71ddc214-e43e-11f1-a725-e8d0fcdd222b"/>
@@ -4263,7 +4256,7 @@ number of animals (and perhaps type) maybe is (are) related to what a Task entai
 <val>(1.0, 0.0, 0.0, 1.0, -31.87101761770515, 2.667055989427695)</val>
 </matrix>
 <points>
-<val>[(3.406166238310618, 3.4425511203082664), (-100.99176924247979, 3.4425511203082806)]</val>
+<val>[(3.406166238310618, 6.885102240616533), (-100.99176924247979, 6.885102240616561)]</val>
 </points>
 <head-connection>
 <ref refid="77fa6a84-e43a-11f1-a725-e8d0fcdd222b"/>
@@ -4690,10 +4683,10 @@ number of animals (and perhaps type) maybe is (are) related to what a Task entai
 <ref refid="82925f6c-e8b6-11f1-aa97-e8d0fcdd222b"/>
 </subject>
 <matrix>
-<val>(1.0, 0.0, 0.0, 1.0, -132.68042846474748, 34.38359998040147)</val>
+<val>(1.0, 0.0, 0.0, 1.0, -132.68042846474748, 37.381184298821836)</val>
 </matrix>
 <points>
-<val>[(104.21557708535295, 13.201993540184844), (-0.18235839543746124, 13.201993540184844)]</val>
+<val>[(104.21557708535295, 10.204409221764479), (-0.18235839543746124, 10.204409221764479)]</val>
 </points>
 <head-connection>
 <ref refid="77fa6a84-e43a-11f1-a725-e8d0fcdd222b"/>
@@ -4959,7 +4952,7 @@ number of animals (and perhaps type) maybe is (are) related to what a Task entai
 <val>(1.0, 0.0, 0.0, 1.0, 122.18222419833768, 125.17735576317432)</val>
 </matrix>
 <points>
-<val>[(93.83599853515625, 99.3268812238573), (93.83599853515625, 51.90376272625326), (0.0, 51.90376272625326), (0.0, -3.165606495596194)]</val>
+<val>[(93.83599853515625, 99.3268812238573), (93.83599853515625, 51.90376272625326), (0.0, 51.90376272625326), (0.0, 16.834393504403806)]</val>
 </points>
 <head-connection>
 <ref refid="837d6690-e43a-11f1-a725-e8d0fcdd222b"/>
@@ -5000,6 +4993,25 @@ number of animals (and perhaps type) maybe is (are) related to what a Task entai
 </class_>
 <name>
 <val>addNewTask</val>
+</name>
+</UML:Operation>
+<UML:Operation id="177a6afe-e8ec-11f1-946e-e8d0fcdd222b">
+<class_>
+<ref refid="77f90a18-e43a-11f1-a725-e8d0fcdd222b"/>
+</class_>
+<name>
+<val>deleteTask</val>
+</name>
+<visibility>
+<val>protected</val>
+</visibility>
+</UML:Operation>
+<UML:Operation id="1e625818-e8ec-11f1-946e-e8d0fcdd222b">
+<class_>
+<ref refid="77f90a18-e43a-11f1-a725-e8d0fcdd222b"/>
+</class_>
+<name>
+<val>notify</val>
 </name>
 </UML:Operation>
 </model>
