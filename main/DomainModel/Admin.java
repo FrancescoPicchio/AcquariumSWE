@@ -1,11 +1,8 @@
-import java.util.List;
+//Admin is an Observer of Sensors and a Subject for Maintainers
+public class Admin extends User implements Subject, Observer {
 
-public class Admin extends User {
-    private List<Maintainer> maintainers;
-
-    public Admin(int id, String name, String surname, List<Maintainer> maintainers) {
+    public Admin(int id, String name, String surname) {
         super(id, name, surname);
-        this.maintainers = maintainers;
     }
 
     public void createTask() {
@@ -13,11 +10,28 @@ public class Admin extends User {
     }
 
     public void createTicket() {
-        notifyMaintainers();
+        notifyObservers();
         throw new UnsupportedOperationException();
     }
 
-    private void notifyMaintainers() {
+    @Override
+    public void addObserver(Observer newObserver) {
+        listOfObservers.add(newObserver);
+    }
+
+    @Override
+    public void removeObserver(Observer targetObserver) {
+        listOfObservers.remove(targetObserver);
+    }
+
+    @Override
+    public void notifyObservers() {
+        throw new UnsupportedOperationException();
+    }
+
+    @Override
+    public void update(Object data) {
+        // TODO implement action that Admin must take when notified by Sensor
         throw new UnsupportedOperationException();
     }
 }

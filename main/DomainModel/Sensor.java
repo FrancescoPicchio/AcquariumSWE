@@ -1,13 +1,12 @@
-public class Sensor {
+public class Sensor implements Subject {
     private int id;
     private int lastMeasurement; // TODO maybe make a Measurement class
     private Exhibit associatedExhibit;
-    private Admin admin;
 
     public Sensor(int id, Exhibit associatedExhibit, Admin admin) {
         this.id = id;
         this.associatedExhibit = associatedExhibit;
-        this.admin = admin;
+        addObserver(admin);
     }
 
     public int getId() {
@@ -34,12 +33,23 @@ public class Sensor {
         this.associatedExhibit = associatedExhibit;
     }
 
-    public Admin getAdmin() {
-        return admin;
+    @Override
+    public void addObserver(Observer newObserver) {
+        if (newObserver instanceof Admin) {
+            listOfObservers.add(newObserver);
+        } else {
+            System.out.println("Sensor can only have Admin as an Observer");
+        }
     }
 
-    public void setAdmin(Admin admin) {
-        this.admin = admin;
+    @Override
+    public void notifyObservers() {
+        throw new UnsupportedOperationException();
+    }
+
+    @Override
+    public void removeObserver(Observer targetObserver) {
+        listOfObservers.remove(targetObserver);
     }
 
 }

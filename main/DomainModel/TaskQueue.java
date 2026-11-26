@@ -1,10 +1,12 @@
+import java.util.ArrayList;
 import java.util.LinkedList;
 
 public class TaskQueue {
     private LinkedList<Task> urgentQueue = new LinkedList<Task>();
     private LinkedList<Task> routineQueue = new LinkedList<Task>();
     // tasks in batch list get reinserted back at the end of the queue
-    private LinkedList<Task> batchQueue = new LinkedList<Task>();
+    private ArrayList<Task> batchQueue = new ArrayList<Task>();
+    private int batchIndex = 0;
 
     public TaskQueue() {
     }
@@ -31,9 +33,20 @@ public class TaskQueue {
     }
 
     public Task assignTask() {
-        // return first a task from urgent queue, if there are any available, else from
-        // routine, else from batch
-        throw new UnsupportedOperationException();
+        Task assigned;
+        if (!urgentQueue.isEmpty()) {
+            assigned = urgentQueue.pop();
+        } else if (!routineQueue.isEmpty()) {
+            assigned = routineQueue.pop();
+        } else {
+            assigned = batchQueue.get(batchIndex);
+            if (batchIndex % batchQueue.size() == 0) {
+                batchIndex = 0;
+            } else {
+                batchIndex++;
+            }
+        }
+        return assigned;
     }
 
 }
