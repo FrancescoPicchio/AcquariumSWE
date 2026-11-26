@@ -1,4 +1,4 @@
-public class Maintainer extends User implements Observer {
+public class Maintainer extends User implements Observer<Ticket> {
     private Ticket currentTicket;
 
     public Maintainer(int id, String name, String surname) {
@@ -18,12 +18,7 @@ public class Maintainer extends User implements Observer {
     }
 
     @Override
-    public void update(Object data) {
-        if (data instanceof Ticket) {
-            // do something
-        } else {
-            System.out.println("Maintainer didn't receive a Ticket");
-        }
+    public void update(Ticket data) {
         throw new UnsupportedOperationException();
     }
 }

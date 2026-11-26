@@ -1,5 +1,5 @@
 //Admin is an Observer of Sensors and a Subject for Maintainers
-public class Admin extends User implements Subject, Observer {
+public class Admin extends User implements Subject, Observer<Object> {
 
     public Admin(int id, String name, String surname) {
         super(id, name, surname);
@@ -30,7 +30,7 @@ public class Admin extends User implements Subject, Observer {
     }
 
     @Override
-    public void update(Object data) {
+    public void update(Object data) { // TODO decide on what the sensor should pass to the Admin
         // TODO implement action that Admin must take when notified by Sensor
         throw new UnsupportedOperationException();
     }

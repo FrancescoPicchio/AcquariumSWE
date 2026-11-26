@@ -1,4 +1,4 @@
-public interface Observer {
+public interface Observer<T> {
     // FIXME maybe specify more instead of using Object?
-    void update(Object data);
+    void update(T data);
 }
