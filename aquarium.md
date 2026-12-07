@@ -63,6 +63,20 @@ The ControlPanel receives readings from the sensors and changes the values of it
 - Observer, for Admin and Sensors.
 - Factory for opening up new exhibits.
 
+## Business Logic
+
+### AdminController
+
+lets you open tickets, create tasks, see readings from sensors
+
+### CaretakerController
+
+lets you pick a task, change task progress
+
+### MaintainerController
+
+lets you see open tickets, and change ticket progress.
+
 ## Use Cases
 
 ## UML

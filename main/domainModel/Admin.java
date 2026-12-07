@@ -1,3 +1,4 @@
+package main.domainModel;
 //Admin is an Observer of Sensors and a Subject for Maintainers
 public class Admin extends User implements Subject, Observer<Object> {
 
