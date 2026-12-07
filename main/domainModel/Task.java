@@ -1,3 +1,4 @@
+package main.domainModel;
 
 public class Task {
     private int id;

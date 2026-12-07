@@ -1,3 +1,5 @@
+package main.domainModel;
+
 public class Sensor implements Subject {
     private int id;
     private int lastMeasurement; // TODO maybe make a Measurement class

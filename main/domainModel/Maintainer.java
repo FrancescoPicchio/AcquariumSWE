@@ -1,3 +1,5 @@
+package main.domainModel;
+
 public class Maintainer extends User implements Observer<Ticket> {
     private Ticket currentTicket;
 

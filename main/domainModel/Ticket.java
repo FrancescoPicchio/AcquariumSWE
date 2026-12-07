@@ -1,3 +1,5 @@
+package main.domainModel;
+
 public class Ticket {
     private int id;
     private Sensor associatedSensor;

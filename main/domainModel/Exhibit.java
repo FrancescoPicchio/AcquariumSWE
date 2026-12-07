@@ -1,3 +1,5 @@
+package main.domainModel;
+
 public class Exhibit {
     private int id;
     private String exhibitType;

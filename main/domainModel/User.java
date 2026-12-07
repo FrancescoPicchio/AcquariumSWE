@@ -1,3 +1,4 @@
+package main.domainModel;
 
 public abstract class User {
 

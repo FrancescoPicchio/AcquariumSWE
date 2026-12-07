@@ -1,3 +1,5 @@
+package main.domainModel;
+
 public class Caretaker extends User {
     Task currentTask;
     TaskQueue queue;

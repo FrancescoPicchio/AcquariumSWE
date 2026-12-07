@@ -1,3 +1,4 @@
+package main.domainModel;
 import java.util.LinkedList;
 
 public interface Subject {
